@@ -10,10 +10,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("4e984b05-02fb-413a-ab8f-f0171832fef4")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("AstroBase.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+726924e9dfa0c0ef7ac750a7535d0923a8af643e")]
 [assembly: System.Reflection.AssemblyProductAttribute("AstroBase.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AstroBase.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
